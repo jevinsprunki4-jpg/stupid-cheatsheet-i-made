@@ -1,0 +1,96 @@
+<!doctype html>
+<html>
+<head>
+<style>
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+display: grid;
+place-items: center;
+height: 100vh;
+background: #000000;
+}
+
+table, th, td {
+border: 1px solid black;
+border-radius: 3px;
+}
+
+.page {
+background: linear-gradient(to right, #000c2625, #000c26);
+width: 95vw;
+padding: 5px;
+color: white;
+border-radius: 5px;
+}
+
+.page table, .page th, .page td {
+border-color: white;
+}
+</style>
+</head>
+<body>
+<div class="page">
+<h1>GameScript Cheatsheet</h1>
+<p>Welcome to the GameScript cheatsheet, where you can learn about operators, classes, blueprints, object, etc.</p>
+<p>You may think if you're making a game, use this code:</p>
+<div style="background: #010101; font-family: monospace; padding: 1em;">
+<span style="color: lightseagreen; font-weight: 700;">import</span> <span style="color: gold">{</span> page, blueprint, text <span style="color: gold">}</span>;
+</div>
+<p>Congratulations! You now have a built-in page.</p>
+<p>But you want a page first.</p>
+<div style="background: #010101; font-family: monospace; padding: 1em;">
+<span style="color: lightseagreen; font-weight: 700;">import</span> <span style="color: gold">{</span> page, blueprint, text <span style="color: gold">}</span>;
+<br>
+<br>
+<span style="color: grey; font-style: italic;">// Use @Override to enable overrides when pasting blueprints</span>
+<br>
+<span style="color: #00cdff; font-weight: 700;">@Override</span>
+<br>
+<span style="color: lightseagreen; font-weight: 700;">page</span> Main <span style="color: gold">{</span>
+<br>
+<span style="color: grey; font-style: italic;">&nbsp;&nbsp;&nbsp; // code...</span>
+<br>
+<span style="color: gold">}</span>
+</div>
+<p>Now this is a page.</p>
+<br>
+<hr>
+<br>
+<h1>Chapter I: Classes</h1>
+<p>You want an object made entirely from a class?</p>
+<p>Here's the sample:</p>
+<div style="background: #010101; font-family: monospace; padding: 1em;">
+<span style="color: lightseagreen; font-weight: 700;">var</span> name <span style="color: plum">=</span> <span style="color: dodgerblue">"User"</span>;
+<br>
+<span style="color: lightseagreen; font-weight: 700;">var</span> age <span style="color: plum">=</span> <span style="color: cadetblue">20</span>;
+<br>
+<br>
+<span style="color: grey; font-style: italic;">// Create a class</span>
+<br>
+<span style="color: lightseagreen; font-weight: 700;">class</span> Main <span style="color: gold">{</span>
+<br>
+<span style="color: grey; font-style: italic;">&nbsp;&nbsp;&nbsp; // Initialize class</span>
+<br>
+<span style="color: lightseagreen; font-weight: 700;">&nbsp;&nbsp;&nbsp; void</span> <span style="color: springgreen; font-weight: 700;">__init</span><span style="color: gold">(<span style="color: orange; font-weight: 700;">self</span>, <span style="color: orange; font-weight: 700;">name</span>, <span style="color: orange; font-weight: 700;">age</span>) {</span>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; self.name <span style="color: plum">=</span> name;
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; self.age <span style="color: plum">=</span> age;
+<br>
+<span style="color: gold">&nbsp;&nbsp;&nbsp; }</span>
+<br>
+<span style="color: gold">}</span>
+<br>
+<br>
+<span style="color: lightseagreen; font-weight: 700;">const</span> p1 <span style="color: plum">=</span> <span style="color: lightblue">Main</span><span style="color: gold">(</span>name, age<span style="color: gold">)</span>;
+<br>
+<span style="color: lightblue">print</span><span style="color: gold">(</span>p1.name, p1.age<span style="color: gold">)</span>; <span style="color: grey; font-style: italic;">// Result: User &nbsp;&nbsp; 20</span>
+</div>
+</div>
+</body>
+</html>
