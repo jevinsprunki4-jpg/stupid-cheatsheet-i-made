@@ -93,11 +93,39 @@ border-color: white;
 </div>
 <p>Nice! You made your first class.</p>
 <h2>Class Methods</h2>
-<p>there are several class methods you can use it on your class. Here is the list:</p>
+<p>There are several class methods you can use it on your class. Here is the list:</p>
 <ul>
 <li>__attr</li>
 <li>__init</li>
+<li>__override</li>
 </ul>
+<p>Here's the sample:</p>
+<h2>__override</h2>
+<div style="background: #010101; font-family: monospace; padding: 1em;">
+<span style="color: lightseagreen; font-weight: 700;">var</span> name <span style="color: plum">=</span> <span style="color: dodgerblue">"User"</span>;
+<br>
+<span style="color: lightseagreen; font-weight: 700;">var</span> age <span style="color: plum">=</span> <span style="color: cadetblue">20</span>;
+<br>
+<br>
+<span style="color: grey; font-style: italic;">// Create a class</span>
+<br>
+<span style="color: lightseagreen; font-weight: 700;">class</span> EEEEEE <span style="color: gold">{</span>
+<br>
+&nbsp;&nbsp;&nbsp; <span style="color: lightseagreen; font-weight: 700;">return</span> <span style="color: dodgerblue">"e"</span>;
+<br>
+<span style="color: lightseagreen; font-weight: 700;">class</span> Main <span style="color: lightseagreen; font-weight: 700;">extends</span> EEEEEE <span style="color: gold">{</span>
+<br>
+<span style="color: grey; font-style: italic;">&nbsp;&nbsp;&nbsp; // override class</span>
+<br>
+<span style="color: lightseagreen; font-weight: 700;">&nbsp;&nbsp;&nbsp; void</span> <span style="color: springgreen; font-weight: 700;">__override</span><span style="color: gold">(<span style="color: orange; font-weight: 700;">self</span>, <span style="color: orange; font-weight: 700;">name</span>, <span style="color: orange; font-weight: 700;">age</span>) {</span>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; self.name <span style="color: plum">=</span> name;
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; self.age <span style="color: plum">=</span> age;
+<br>
+<span style="color: gold">&nbsp;&nbsp;&nbsp; }</span>
+<br>
+<span style="color: gold">}</span>
 </div>
 </body>
 </html>
